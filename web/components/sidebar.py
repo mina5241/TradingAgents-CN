@@ -278,7 +278,16 @@ def render_sidebar():
             # 保存到持久化存储
             save_model_selection(st.session_state.llm_provider, st.session_state.model_category, llm_model)
         elif llm_provider == "siliconflow":
-            siliconflow_options = ["Qwen/Qwen3-30B-A3B-Thinking-2507", "Qwen/Qwen3-30B-A3B-Instruct-2507", "Qwen/Qwen3-235B-A22B-Thinking-2507", "Qwen/Qwen3-235B-A22B-Instruct-2507","deepseek-ai/DeepSeek-R1", "zai-org/GLM-4.5", "moonshotai/Kimi-K2-Instruct"]
+            siliconflow_options = [
+                "Qwen/Qwen3-30B-A3B-Thinking-2507",
+                "Qwen/Qwen3-30B-A3B-Instruct-2507",
+                "Qwen/Qwen3-235B-A22B-Thinking-2507",
+                "Qwen/Qwen3-235B-A22B-Instruct-2507",
+                "deepseek-ai/DeepSeek-R1",
+                "deepseek-ai/DeepSeek-V3.2-Exp",
+                "zai-org/GLM-4.5",
+                "moonshotai/Kimi-K2-Instruct",
+            ]
 
             # 获取当前选择的索引
             current_index = 0
@@ -295,6 +304,7 @@ def render_sidebar():
                     "Qwen/Qwen3-235B-A22B-Thinking-2507": "Qwen3-235B-A22B-Thinking-2507 - 235B思维链模型",
                     "Qwen/Qwen3-235B-A22B-Instruct-2507": "Qwen3-235B-A22B-Instruct-2507 - 235B指令模型",
                     "deepseek-ai/DeepSeek-R1": "DeepSeek-R1",
+                    "deepseek-ai/DeepSeek-V3.2-Exp": "DeepSeek-V3.2-Exp - 实验版推理模型",
                     "zai-org/GLM-4.5": "GLM-4.5 - 智谱",
                     "moonshotai/Kimi-K2-Instruct": "Kimi-K2-Instruct",
                 }[x],
