@@ -12,6 +12,12 @@ TradingAgents-CN v0.1.2新增了对Google AI的完整支持，包括：
 - **Gemini 1.5 Flash** - 快速响应，适合简单分析
 - **智能混合嵌入** - Google AI推理 + 阿里百炼嵌入
 
+## 🌐 API 端点 URL
+
+- 官方 Google Generative Language API: https://generativelanguage.googleapis.com/v1
+
+说明：Gemini 通过官方 SDK（langchain-google-genai）调用该端点，通常无需手动设置 base_url。
+
 ## 🔑 获取Google AI API密钥
 
 ### 1. 访问Google AI Studio

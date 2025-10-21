@@ -55,6 +55,7 @@
 ### ⚙️ 配置与部署
 - [配置说明](./configuration/config-guide.md) - 配置文件详解 (v0.1.11更新) ✨
 - [LLM配置](./configuration/llm-config.md) - 大语言模型配置 (v0.1.11更新) ✨
+- [API 端点一览](./configuration/api-endpoints.md) - 常用 OpenAI/Gemini 端点位置与代码路径 ✨
 - [多提供商配置](./configuration/multi-provider-config.md) - 4大LLM提供商配置指南 (v0.1.11新增) ✨
 - [OpenRouter配置](./configuration/openrouter-config.md) - OpenRouter 60+模型配置 (v0.1.11新增) ✨
 - [Docker配置](./configuration/docker-config.md) - Docker环境配置指南 (v0.1.7) ✨
