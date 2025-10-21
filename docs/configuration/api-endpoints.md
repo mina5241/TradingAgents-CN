@@ -22,6 +22,18 @@
   - 文件: tradingagents/default_config.py
   - 键: backend_url = "https://api.openai.com/v1"
 
+- 运行时组装端点并传入模型
+  - 文件: tradingagents/graph/trading_graph.py
+  - 说明: 根据 llm_provider 把 config["backend_url"] 传给 ChatOpenAI；Google 使用 ChatGoogleOpenAI（无需 base_url）
+
+- Web 分析运行器（按提供商设置 backend_url）
+  - 文件: web/utils/analysis_runner.py
+  - 说明: 根据 llm_provider 设置 config["backend_url"]（Google 不依赖此值）
+
+- Web UI 自定义端点
+  - 文件: web/components/sidebar.py
+  - 说明: “🔧 自定义OpenAI端点”中输入的 URL 会保存在 session，并由分析运行器带入配置
+
 - Google AI 适配器（Gemini）
   - 文件: tradingagents/llm_adapters/google_openai_adapter.py
   - 说明: 使用 ChatGoogleGenerativeAI（langchain-google-genai），对应 Google Generative Language API
